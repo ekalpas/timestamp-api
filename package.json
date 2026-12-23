@@ -9,6 +9,6 @@
   "author": "ekalpas",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.14.0"
+    "express": "^5.3.0"
   }
 }
